@@ -1,3 +1,111 @@
 {
-    "tornei": []
+    "tornei": [
+        {
+            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=12C558E8-006F-495B-9398-8A94799D72EC",
+            "categoria": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
+            "tabellone": "Singolare Femminile Under 12",
+            "iscritti": []
+        },
+        {
+            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=12C558E8-006F-495B-9398-8A94799D72EC",
+            "categoria": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
+            "tabellone": "Singolare Maschile Under 12",
+            "iscritti": [
+                "DOMENICO COLARUSSO4.6",
+                "MATTEO MARCHETTI 4.4",
+                "GUGLIELMO D' ANNA4.6",
+                "STEFANO GIORGI4.NC",
+                "FRANCESCO RICCIARDELLI4.5",
+                "DIEGO SPARACCA4.NC",
+                "NICHOLAS GANGEMI4.3",
+                "EDOARDO LORENZO IACOVACCI4.3",
+                "LORENZO  MILITTO4.2",
+                "LORENZO PIZZUTI4.2",
+                "GIULIO KOCH4.2",
+                "ALESSANDRO PRIAMO4.4"
+            ]
+        },
+        {
+            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=12C558E8-006F-495B-9398-8A94799D72EC",
+            "categoria": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
+            "tabellone": "Singolare Femminile Under 14",
+            "iscritti": [
+                "ANTONIA MARIA PAUNESCU3.5",
+                "FRANCESCA  RULLO 4.NC",
+                "GRETA PALADINI4.NC",
+                "ELENA  ODDI4.3",
+                "DALIA MARIE ARMENTANO4.1",
+                "ALICE STRABIOLI4.5"
+            ]
+        },
+        {
+            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=12C558E8-006F-495B-9398-8A94799D72EC",
+            "categoria": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
+            "tabellone": "Singolare Maschile Under 18",
+            "iscritti": [
+                "MATTEO  CHIUSURI 4.3",
+                "EDOARDO CELANI3.5",
+                "LEONARDO CORNEO4.2",
+                "CONRAD RICCARDO WERNER4.NC",
+                "PASQUALE FUSCO4.3",
+                "CIRO ACQUAVIVA4.1",
+                "ALESSANDRO CARATELLI4.2",
+                "FEDERICO COLANDREA4.3",
+                "FRANCESCO FERRARI3.4",
+                "JACOPO FUSO4.3",
+                "BRIAN NEKTARIE SOARE3.5",
+                "FLAVIO CROCETTI4.5",
+                "FLAVIO DOMIZIANO ROSSI4.3",
+                "LORENZO RICCIARDI4.3",
+                "MARCO FARINA3.2",
+                "DANIELE ARMOCIDA3.5",
+                "ENRICO BOLLERO4.3",
+                "LEONARDO LORI3.4",
+                "RICCARDO GRASSO4.1",
+                "DIEGO VERRILLO3.3",
+                "EMANUELE CURCI4.3",
+                "GABRIELE IELAPI4.NC"
+            ]
+        },
+        {
+            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=12C558E8-006F-495B-9398-8A94799D72EC",
+            "categoria": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
+            "tabellone": "Singolare Femminile Under 18",
+            "iscritti": [
+                "MATILDE MARIA VISANI4.6"
+            ]
+        },
+        {
+            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=12C558E8-006F-495B-9398-8A94799D72EC",
+            "categoria": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
+            "tabellone": "Singolare Maschile Under 14",
+            "iscritti": [
+                "THOMAS PUZZILLI4.1",
+                "MATTEO MARIA TORDI4.2",
+                "ANDREA ZUGARO3.5",
+                "GIOVANNI COLARUSSO4.3",
+                "LUCA SECONDINO4.1",
+                "MICHELE VIVONA3.4",
+                "PHILIPPE LEON ERREDE4.2",
+                "ALESSIO SPAGNOLO4.1",
+                "FRANCESCO FERRARI3.4",
+                "MATTIA SCARCIGLIA3.5",
+                "MANUEL COSTANTINI4.NC",
+                "GIULIO KOCH4.2",
+                "SAMUELE SISTO4.5",
+                "FEDERICO RULLO3.5",
+                "EDOARDO MARIA  SPADONI 3.5",
+                "TOMMASO PASCUCCI3.4",
+                "MATTEO DI GIAMBERARDINO4.NC",
+                "ALESSIO PIETRINI4.3",
+                "ALESSANDRO  INCERTI CANTIMORI 4.3",
+                "ALESSIO GATTA4.2",
+                "RAOUL  BASSI4.4",
+                "DAVIDE DICECCA4.2",
+                "DIEGO BARABINO 3.5",
+                "VALERIO INZIRILLO3.4",
+                "ANDREA GUIDA3.4"
+            ]
+        }
+    ]
 }
