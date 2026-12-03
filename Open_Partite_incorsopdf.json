@@ -1,13 +1,30 @@
 {
-    "report_data": "03/12/2026 12:16",
+    "report_data": "03/12/2026 19:52",
     "tornei": [
         {
-            "nome": "1^ TAPPA CIRCUTO INVERNALE CRLAZIO 4^ CATEGORIA SINGOLARE M/ DOPPIO M/F/MISTO (LIM 4.1)",
+            "nome": "LIFE CLUB M/F",
             "data": "03/12/2026",
             "partite": [
-                "03/12/2026; 00:00; No. Campo Principale CAMPO 1 CAMPO 2 CAMPO 3",
-                "03/12/2026; 14:30; 1 Inizio  Singolare Maschile Open SOLDATI SANDRO vs DI FEDERICO MATTIA Inizio  Singolare Femminile Open DE MONTE ALESSANDRA vs CALDERISI GIULIA Inizio  Singolare Maschile Open GENOVA LUIGI vs SIMONI STEFANO Inizio  Singolare Femminile Open ACCOLLI MICHELLE vs MOLINARI KATIA",
-                "03/12/2026; 16:00; 2 Non prima delle Singolare Maschile Open POZZI STEFANO vs ROSSOMANDO MARCO VALERIO Non prima delle Singolare Maschile Open CUPINI FRANCESCO vs PALCONI PETTINA; SCARPELLI RAFFAELLA vs BOSCIONI SABRINA"
+                "03/12/2026; 00:00; No. Campo 1 Campo 2",
+                "03/12/2026; 11:00; 1 ERREDE MARCO vs RIGLIETTI GIACOMO",
+                "03/12/2026; 14:00; 1 PALUCCI BARBARA vs ANTONUCCI GAIA o CICCOMARTINO MARGHERITA",
+                "03/12/2026; 15:30; 1 PROIETTI GIANLUCA vs PACIFICI LUIGI Inizio  Singolare Maschile Open LIM; 1 CARDARELLI GABRIELE o MALIGHETTI MASSIMO vs MORESCHINI ALESSANDRO",
+                "03/12/2026; 17:00; 1 CIOCIANO LORENZO vs PANVINO VALERIO MASSIMO Inizio  Singolare Femminile Open LIM; 1 CERASO EVA o FIORAMONTI CAROLA vs TULACZ ANGELIKA BEATA",
+                "03/12/2026; 18:30; 1 DI GIAMBERARDINO SERGIO vs PASSACANTILLI DAVID o DI DOMENICO LORENZO Inizio  Singolare Maschile Open LIM; 1 BELLEI RICCARDO vs CAPOLA CRISTIAN",
+                "03/12/2026; 20:00; 1 MODICA ALESSANDRO vs PILLA LUCA Inizio  Singolare Maschile Open LIM; 1 MEUCCI ANDREA vs DE VECCHIS MATTEO o LIGUORI RAFFAELE"
+            ]
+        },
+        {
+            "nome": "LIFE CLUB M/F",
+            "data": "04/12/2026",
+            "partite": [
+                "04/12/2026; 00:00; No. Campo 1 Campo 2",
+                "04/12/2026; 10:00; PILLA LUCA vs VAGNI ALESSIO",
+                "04/12/2026; 13:00; 1 LIBERTINI EZIO vs MEUCCI ANDREA",
+                "04/12/2026; 15:00; 1 DOMENICONI MARIA vs PALUCCI BARBARA o ANTONUCCI GAIA Non prima delle Singolare Maschile Open LIM; 1 BELLEI RICCARDO o CAPOLA CRISTIAN vs PROIETTI GIANLUCA o PACIFICI LUIGI",
+                "04/12/2026; 16:30; 1 DICHIARA FEDERICO vs DI GIAMBERARDINO SERGIO o DI DOMENICO LORENZO Dopo debito riposo non prima delle Singolare Maschile Open LIM; 1 MODICA ALESSANDRO o PILLA LUCA vs ERREDE MARCO",
+                "04/12/2026; 18:00; BRANDIMARTE PAOLO vs FILIPPI ALESSIO; 1 FIORAMONTI CAROLA o TULACZ ANGELIKA BEATA vs CUNDO",
+                "04/12/2026; 19:30; 1 TORTORELLA GIACOMO vs MALIGHETTI MASSIMO"
             ]
         }
     ]
