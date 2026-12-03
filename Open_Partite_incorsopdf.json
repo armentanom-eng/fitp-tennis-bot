@@ -1,4 +1,14 @@
 {
-    "report_data": "03/12/2026 03:24",
-    "tornei": []
+    "report_data": "03/12/2026 12:16",
+    "tornei": [
+        {
+            "nome": "1^ TAPPA CIRCUTO INVERNALE CRLAZIO 4^ CATEGORIA SINGOLARE M/ DOPPIO M/F/MISTO (LIM 4.1)",
+            "data": "03/12/2026",
+            "partite": [
+                "03/12/2026; 00:00; No. Campo Principale CAMPO 1 CAMPO 2 CAMPO 3",
+                "03/12/2026; 14:30; 1 Inizio  Singolare Maschile Open SOLDATI SANDRO vs DI FEDERICO MATTIA Inizio  Singolare Femminile Open DE MONTE ALESSANDRA vs CALDERISI GIULIA Inizio  Singolare Maschile Open GENOVA LUIGI vs SIMONI STEFANO Inizio  Singolare Femminile Open ACCOLLI MICHELLE vs MOLINARI KATIA",
+                "03/12/2026; 16:00; 2 Non prima delle Singolare Maschile Open POZZI STEFANO vs ROSSOMANDO MARCO VALERIO Non prima delle Singolare Maschile Open CUPINI FRANCESCO vs PALCONI PETTINA; SCARPELLI RAFFAELLA vs BOSCIONI SABRINA"
+            ]
+        }
+    ]
 }
