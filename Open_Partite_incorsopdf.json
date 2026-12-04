@@ -1,6 +1,31 @@
 {
-    "report_data": "04/12/2026 04:58",
+    "report_data": "04/12/2026 18:41",
     "tornei": [
+        {
+            "nome": "LIFE CLUB M/F",
+            "data": "04/12/2026",
+            "partite": [
+                "04/12/2026; 00:00; No. Campo 1 Campo 2",
+                "04/12/2026; 10:00; PILLA LUCA vs VAGNI ALESSIO",
+                "04/12/2026; 13:00; 1 LIBERTINI EZIO vs MEUCCI ANDREA",
+                "04/12/2026; 15:00; 1 DOMENICONI MARIA vs PALUCCI BARBARA o ANTONUCCI GAIA Non prima delle Singolare Maschile Open LIM; 1 BELLEI RICCARDO o CAPOLA CRISTIAN vs PROIETTI GIANLUCA o PACIFICI LUIGI",
+                "04/12/2026; 16:30; 1 DICHIARA FEDERICO vs DI GIAMBERARDINO SERGIO o DI DOMENICO LORENZO Dopo debito riposo non prima delle Singolare Maschile Open LIM; 1 MODICA ALESSANDRO o PILLA LUCA vs ERREDE MARCO",
+                "04/12/2026; 18:00; BRANDIMARTE PAOLO vs FILIPPI ALESSIO; 1 FIORAMONTI CAROLA o TULACZ ANGELIKA BEATA vs CUNDO",
+                "04/12/2026; 19:30; 1 TORTORELLA GIACOMO vs MALIGHETTI MASSIMO"
+            ]
+        },
+        {
+            "nome": "LIFE CLUB M/F",
+            "data": "05/12/2026",
+            "partite": [
+                "05/12/2026; 00:00; No. Campo 1 Campo 2",
+                "05/12/2026; 10:00; 1 GRAZIANI MARCO vs TORTORELLA GIACOMO o MALIGHETTI MASSIMO Inizio  Singolare Maschile Open LIM; 1 MIRAZITA ANDREA vs CAPOLA CRISTIAN o PROIETTI GIANLUCA",
+                "05/12/2026; 11:30; 1 CARULLI ROBERTO vs ERREDE MARCO Non prima delle Singolare Maschile Open LIM; 1 PASSALACQUA MARCO vs q",
+                "05/12/2026; 13:00; 1 RODIO FABRIZIO vs q Non prima delle Singolare Maschile Open LIM; 1 MAZZUCA RAUL vs q",
+                "05/12/2026; 16:30; 1 BERTINI GIAN LORENZO vs INZIRILLO VALERIO",
+                "05/12/2026; 18:00; PILLA LUCA vs INZIRILLO VALERIO; 1 DIAMILLA PAOLO vs MATTEI CRISTIANO"
+            ]
+        },
         {
             "nome": "SUPER CIRCUITO RODEO VILLAYORK ROMA LIM. 3.3 - 5° TAPPA (CON AL MONTEPREMII MASTER FINALE) VIA DI FORTE BRAVETTA 219",
             "data": "04/12/2026",
@@ -15,6 +40,33 @@
                 "04/12/2026; 19:00; 7 Non prima delle Singolare Maschile Open FOSSI ALESSIO o DE MEIS FRANCO o ULRIKH MARK vs PARDINI MAURIZIO Non prima delle Singolare Maschile Open BONGIANNI FABIO MASSIMO o LAVALLE FRANCESCO o TAN MICHELANGELO ABAYA o MARCHETTI PARMA FILIPPO FABIO vs POLZONI RICCARDO",
                 "04/12/2026; 20:00; 8 Non prima delle Non prima delle Non prima delle",
                 "04/12/2026; 20:00; 8 Non prima delle Singolare Maschile Open IACOBONE SABINO vs BELLEGGIA EDOARDO Non prima delle Singolare Femminile Open MENCARELLI MARTINA vs MEONI LORENZA o BLANCO ROBERTA o DALLA TORRE PAOLA o COCCI CAMILLA Non prima delle Singolare Femminile Open CARROZZA SIMONA o RUETTA CHIARA vs GIORDANO PAOLA"
+            ]
+        },
+        {
+            "nome": "1^ TAPPA CIRCUTO INVERNALE CRLAZIO 4^ CATEGORIA SINGOLARE M/ DOPPIO M/F/MISTO (LIM 4.1)",
+            "data": "04/12/2026",
+            "partite": [
+                "04/12/2026; 00:00; No. Campo Principale CAMPO 1",
+                "04/12/2026; 13:30; 1 Inizio  Singolare Maschile Open SCIARPELLETTI FEDERICO vs ROSI RICCARDO Inizio  Singolare Maschile Open SIMONI STEFANO vs ROSSOMANDO MARCO VALERIO",
+                "04/12/2026; 15:00; 2 Non prima delle Singolare Maschile Open SOLDATI SANDRO vs PALCONI PETTINA; FLAVIO Non prima delle Singolare Femminile Open CALDERISI GIULIA vs MOLINARI KATIA",
+                "04/12/2026; 17:00; RICCARDELLI SABRINA vs FURNO ERMELINDA"
+            ]
+        },
+        {
+            "nome": "1^ TAPPA CIRCUTO INVERNALE CRLAZIO 4^ CATEGORIA SINGOLARE M/ DOPPIO M/F/MISTO (LIM 4.1)",
+            "data": "05/12/2026",
+            "partite": [
+                "05/12/2026; 00:00; No. Campo Principale CAMPO 1",
+                "05/12/2026; 13:00; 1 Inizio  Singolare Maschile Open SOLDATI SANDRO vs ROSSOMANDO MARCO VALERIO Inizio  Doppio Femminile Open CANONICO MARIA CRISTINA; SCARPELLI RAFFAELLA vs TIBERI STEFANIA"
+            ]
+        },
+        {
+            "nome": "RODEI LONG WEEKEND - IV E III CATEGORIA - VILLA AURELIA SPORTING CLUB - VIA DEI BEVILACQUA 41 ROMA RM",
+            "data": "05/12/2026",
+            "partite": [
+                "05/12/2026; 00:00; No. Campo A Campo B CAMPO C CAMPO D CAMPO E",
+                "05/12/2026; 17:00; 1 BROKS STEFANS vs OSTUNI VINCENZO Inizio  Singolare Maschile Open LIM NC; 1 DE GIORGI LUCA vs DESSI FRANCESCO Inizio  Singolare Maschile Open LIM NC; 1 RAFFI ANDREA vs FORTE LUIGI Inizio  Singolare Maschile Open LIM NC; 1 CIURLEO FRANCESCO vs MUNAFÒ CORRADO Inizio  Singolare Maschile Open LIM NC; 1 NAPPA MAURIZIO vs GENNARI PAOLO MARCELLO",
+                "05/12/2026; 19:30; 1 CAPORASO GIANCARLO vs BROKS STEFANS o OSTUNI VINCENZO Dopo debito riposo non prima delle Singolare Maschile Open LIM NC; 1 DE GIORGI LUCA o DESSI FRANCESCO vs RAFFI ANDREA o FORTE LUIGI Dopo debito riposo non prima delle Singolare Maschile Open LIM NC; 1 CIURLEO FRANCESCO o MUNAFÒ CORRADO vs DI CARO SIMONE Dopo debito riposo non prima delle Singolare Maschile Open LIM NC; 1 NAPPA MAURIZIO o GENNARI PAOLO MARCELLO vs COLOMBO MATTIA"
             ]
         }
     ]
