@@ -1,4 +1,29 @@
 {
-    "report_data": "04/12/2026 05:25",
-    "tornei": []
+    "report_data": "04/12/2026 22:07",
+    "tornei": [
+        {
+            "nome": "CITTÀ DI MONTEROTONDO",
+            "data": "05/12/2026",
+            "partite": [
+                "05/12/2026; 00:00; No. Campo 1 Campo 2 campo 3 campo 4",
+                "05/12/2026; 14:00; 1 Inizio  Singolare Maschile Under 14 GATTO TOMMASO vs MANGIONE EDOARDO Inizio  Singolare Maschile Under 10 VINUCCI MATTEO vs RIZZUTO SERLINI EMANUELE Inizio  Singolare Maschile Under 10 PERALI ROBERTO vs MARONI CLAUDIO",
+                "05/12/2026; 00:00; 2 A seguire Singolare Maschile Under 14 GATTO TOMMASO o MANGIONE EDOARDO vs FIORENZA ALESSANDRO A seguire Singolare Maschile Under 12 MANCINI NICCOLO; vs VINUCCI NICOLÒ A seguire Singolare Maschile Under 12 BONO CRISTIAN vs MONNI MATTIA",
+                "05/12/2026; 16:00; 3 A seguire Singolare Maschile Under 10 PATRIZI PAOLO vs BOLLERO MATTEO A seguire Singolare Maschile Under 10 D; ALONZO RICCARDO vs DI NAPOLI LEONARDO A seguire Singolare Maschile Under 12 BONO CRISTIAN o MONNI MATTIA vs DI LEONARDO DANIEL Inizio  Singolare Maschile Under 12 GIUFFRE",
+                "05/12/2026; 00:00; 4 A seguire Singolare Maschile Under 14 CAMILLI EDOARDO GABRIELE vs RABBIA RICCARDO"
+            ]
+        },
+        {
+            "nome": "18° RODEO GIOVANILE \"NUII\"",
+            "data": "05/12/2026",
+            "partite": [
+                "05/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3 Campo 4",
+                "05/12/2026; 13:00; 1 Inizio  Singolare Maschile Under 18 TAN MICHELANGELO ABAYA vs D; URSO MATTEO Inizio  Singolare Maschile Under 18 FARINELLI MATTEO vs TUCCERI CIMINI HUNOR Inizio  Singolare Maschile Under 14 DE GIGLIO MATTIA vs VISCOMI DIEGO LEON Inizio  Singolare Maschile Under 12 NOVELLI DIAGO MATTEO vs VARÌ LORENZO",
+                "05/12/2026; 14:00; 2 Dopo debito riposo non prima delle Singolare Maschile Under 18 BENEDETTI LUDOVICO vs TAN MICHELANGELO ABAYA o D; URSO MATTEO Non prima delle Singolare Maschile Under 12 SPARACCA DIEGO vs PISA DI MONTEROSA GIULIO Non prima delle Singolare Maschile Under 12 GADALETA TIZIANO vs FEDELI LEONARDO Dopo debito riposo non prima delle Singolare Maschile Under 12 MANNUCCI MATTEO vs NOVELLI DIAGO MATTEO o VARÌ LORENZO",
+                "05/12/2026; 15:00; 3 Non prima delle Singolare Maschile Under 14 CALI ALESSANDRO vs FERRAO RICCARDO Dopo debito riposo non prima delle Singolare Maschile Under 14 DE GIGLIO MATTIA o VISCOMI DIEGO LEON vs BALDINI FRANCESCO Dopo debito riposo non prima delle Singolare Maschile Under 18 PETRUCCI RICCARDO vs q Dopo debito riposo non prima delle Singolare Maschile Under 18 q vs AVERSA FEDERICO",
+                "05/12/2026; 16:00; 4 Dopo debito riposo non prima delle Singolare Maschile Under 12 VACCARO SAMUEL vs q Dopo debito riposo non prima delle Singolare Maschile Under 12 q vs NARDI FILIPPO Dopo debito riposo non prima delle Singolare Maschile Under 18 SALMERI DANIELE vs PETRUCCI RICCARDO o q Dopo debito riposo non prima delle Singolare Maschile Under 18 q o AVERSA FEDERICO vs VENAFRA ADRIANO",
+                "05/12/2026; 16:30; 5 Non prima delle Singolare Maschile Under 14 MONTANARO JACOPO vs CAMONI FRANCESCO Dopo debito riposo non prima delle Singolare Maschile Under 14 RISTALLO RICCARDO vs CALI ALESSANDRO o FERRAO RICCARDO Dopo debito riposo non prima delle Singolare Maschile Under 14 DE GIGLIO MATTIA o VISCOMI DIEGO LEON o BALDINI FRANCESCO vs IENNE LEONARDO Dopo debito riposo non prima delle Singolare Maschile Under 12 q vs RICCIARDELLI FRANCESCO",
+                "05/12/2026; 17:00; 6 Dopo debito riposo non prima delle Singolare Maschile Under 12 PALMULLI VALERIO vs VACCARO SAMUEL o q Dopo debito riposo non prima delle Singolare Maschile Under 12 q o NARDI FILIPPO vs DI LEO EDOARDO Dopo debito riposo non prima delle Singolare Maschile Under 18 IANNOTTI MATTEO vs SALMERI DANIELE o PETRUCCI RICCARDO o q Dopo debito riposo non prima delle Singolare Maschile Under 18 q o AVERSA FEDERICO o VENAFRA ADRIANO vs DEZI ANDREA"
+            ]
+        }
+    ]
 }
