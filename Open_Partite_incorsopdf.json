@@ -1,17 +1,27 @@
 {
-    "report_data": "06/12/2026 12:51",
+    "report_data": "06/12/2026 18:31",
     "tornei": [
         {
-            "nome": "RODEO DI NATALE",
+            "nome": "LIFE CLUB M/F",
             "data": "06/12/2026",
             "partite": [
-                "06/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3",
-                "06/12/2026; 11:00; 1 Inizio  Singolare Femminile Open DONATI MARIJANA vs GALATRO MARIANNA Inizio  Singolare Femminile Open RUETTA CHIARA vs GAUDIO ELENA",
-                "06/12/2026; 12:00; 2 Inizio  Singolare Maschile Open CATARINACCI ANDREA vs MARZI GUIZADO LEONARDO MICHELANGELO Inizio  Singolare Maschile Open MORRONE MASSIMILIANO vs VERONA MARCO Dopo debito riposo non prima delle Singolare Femminile Open DONATI MARIJANA o GALATRO MARIANNA vs RUETTA CHIARA o GAUDIO ELENA",
-                "06/12/2026; 13:00; 3 Inizio  Singolare Maschile Open BORAGINE DANILO vs FORTUNATI JACOPO Inizio  Singolare Maschile Open TRAVERSA GABRIELE vs IACOBONE SABINO",
-                "06/12/2026; 14:00; 4 Dopo debito riposo non prima delle Singolare Maschile Open MORRONE MASSIMILIANO o VERONA MARCO vs CATARINACCI ANDREA o MARZI GUIZADO LEONARDO MICHELANGELO Dopo debito riposo non prima delle Singolare Maschile Open BORAGINE DANILO o FORTUNATI JACOPO vs TRAVERSA GABRIELE o IACOBONE SABINO",
-                "06/12/2026; 15:30; 5 Dopo debito riposo non prima delle Singolare Maschile Open BELLI TOMMASO vs q Dopo debito riposo non prima delle Singolare Maschile Open q vs LIGALUPO DARIO",
-                "06/12/2026; 16:30; 6 Dopo debito riposo non prima delle Singolare Maschile Open BELLI TOMMASO o q vs q o LIGALUPO DARIO"
+                "06/12/2026; 00:00; No. Campo 1 Campo 2",
+                "06/12/2026; 10:00; 1 PASSALACQUA MARCO o DI GIAMBERARDINO SERGIO vs RODIO FABRIZIO o CIOCIANO LORENZO Inizio  Singolare Maschile Open LIM; 1 MIRAZITA ANDREA vs BARONI NICCOLO",
+                "06/12/2026; 11:30; 1 GIULIANI MARCO vs MAZZUCA RAUL o MEUCCI ANDREA Non prima delle Singolare Femminile Open LIM; 1 PIETROPAOLI BARBARA vs DOMENICONI MARIA",
+                "06/12/2026; 13:00; 1 CARULLI ROBERTO vs BELLINI LORENZO Non prima delle Singolare Maschile Open LIM; 1 MALIGHETTI MASSIMO vs MONFORTE MASSIMILIANO",
+                "06/12/2026; 16:30; 1 BERTINI GIAN LORENZO vs INZIRILLO VALERIO Inizio  Singolare Maschile Open LIM; 1 DIAMILLA PAOLO o MATTEI CRISTIANO vs BURBUGLINI GIACOMO"
+            ]
+        },
+        {
+            "nome": "LIFE CLUB M/F",
+            "data": "07/12/2026",
+            "partite": [
+                "07/12/2026; 00:00; No. Campo 1 Campo 2",
+                "07/12/2026; 10:00; 1 MONFORTE MASSIMILIANO vs GALANTE ALESSANDRO Inizio  Singolare Maschile Open LIM; 1 VAGNI ALESSIO vs CIOCIANO LORENZO",
+                "07/12/2026; 11:30; 1 PIETROPAOLI BARBARA vs DOMENICONI MARIA",
+                "07/12/2026; 13:00; 1 MIRAZITA ANDREA vs GIUFFRE",
+                "07/12/2026; 14:30; 1 BELLINI LORENZO vs GAMBACORTA FRANCESCO",
+                "07/12/2026; 20:30; 1 GIULIANI MARCO vs BERTINI GIAN LORENZO o INZIRILLO VALERIO"
             ]
         }
     ]
