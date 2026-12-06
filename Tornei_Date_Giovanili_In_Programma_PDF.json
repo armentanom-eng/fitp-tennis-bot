@@ -1,4 +1,27 @@
 {
-    "report_data": "06/12/2026 13:47",
-    "tornei": []
+    "report_data": "06/12/2026 22:00",
+    "tornei": [
+        {
+            "nome": "CAMPIONATI ITALIANI UNDER 16 MASCHILI - BY ITALGAS (PRESSO CPO TIRRENIA)",
+            "data": "07/12/2026",
+            "partite": [
+                "07/12/2026; 00:00; No. Campo 1 Campo 2",
+                "07/12/2026; 09:30; 1 Inizio  Singolare Maschile Under 16 SCOTACCI ALBERTO vs TRANCIUC MARCO ANTONIO Inizio  Singolare Maschile Under 16 MAZZOLI MANUEL vs LUPO PETER JOSEF",
+                "07/12/2026; 00:00; 2 A seguire Singolare Maschile Under 16 GIULINI STEFANO MARIA vs HUBER MORETTI EDOARDO A seguire Singolare Maschile Under 16 BRAMANTI PIETRO vs GALLO FILIPPO",
+                "07/12/2026; 11:30; AMICO ADRIANO vs VENTURA QUISPE GIORDANO RAFAEL Non prima delle Singolare Maschile Under 16 VOLTAREL EDOARDO vs RADULESCU LUCA TEODOR",
+                "07/12/2026; 00:00; 4 A seguire Singolare Maschile Under 16 PISANI MARIO vs FAZION FILIPPO A seguire Singolare Maschile Under 16 CRICRÌ ENRICO vs MINNITI PIETRO"
+            ]
+        },
+        {
+            "nome": "CAMPIONATI ITALIANI UNDER 16 FEMMINILI - BY ITALGAS (PRESSO CPO FORMIA)",
+            "data": "07/12/2026",
+            "partite": [
+                "07/12/2026; 00:00; No. Campo 1 (Centrale) Campo 2",
+                "07/12/2026; 09:30; VENUS KLEYMAR vs BENTINI ANGIE Inizio  Singolare Femminile Under 16 PALMUCCI GIADA vs NELLI IRIS",
+                "07/12/2026; 00:00; 2 A seguire Singolare Femminile Under 16 CERIOTTI BIANCA ANGELICA vs MATRIGIANI ANGELICA A seguire Singolare Femminile Under 16 PESCOSOLIDO ELENA vs ABRIOLA ELISA",
+                "07/12/2026; 00:00; 3 A seguire Singolare Femminile Under 16 ZOPPAS GIULIA vs BINO VITTORIA A seguire Singolare Femminile Under 16 SLAV MARTINA vs VALLERGA TERESA",
+                "07/12/2026; 00:00; 4 A seguire Singolare Femminile Under 16 SANTI CLARISSA vs AZOITEI ANA CATERINA A seguire Singolare Femminile Under 16 TINTI GIOVANNA vs ANGELI GIOIA"
+            ]
+        }
+    ]
 }
