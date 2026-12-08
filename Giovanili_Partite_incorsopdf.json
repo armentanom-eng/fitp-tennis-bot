@@ -1,15 +1,6 @@
 {
-    "report_data": "08/12/2026 06:13",
+    "report_data": "08/12/2026 15:10",
     "tornei": [
-        {
-            "nome": "CAMPIONATI ITALIANI UNDER 16 FEMMINILI - BY ITALGAS (PRESSO CPO FORMIA)",
-            "data": "08/12/2026",
-            "partite": [
-                "08/12/2026; 00:00; No. Campo 1 (Centrale) Campo 2",
-                "08/12/2026; 09:00; 1 Inizio  Singolare Femminile Under 16 BENTINI ANGIE vs MATRIGIANI ANGELICA Inizio  Singolare Femminile Under 16 ABRIOLA ELISA vs PALMUCCI GIADA",
-                "08/12/2026; 00:00; 2 A seguire Singolare Femminile Under 16 ZOPPAS GIULIA vs ANGELI GIOIA A seguire Singolare Femminile Under 16 SANTI CLARISSA vs SLAV MARTINA"
-            ]
-        },
         {
             "nome": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
             "data": "08/12/2026",
@@ -17,6 +8,36 @@
                 "08/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3",
                 "08/12/2026; 13:00; 1 Inizio  Singolare Femminile Under 14 PAUNESCU ANTONIA MARIA vs ARMENTANO DALIA MARIE Inizio  Singolare Maschile Under 14 PUZZILLI THOMAS vs COLARUSSO GIOVANNI Inizio  Singolare Maschile Under 14 SECONDINO LUCA vs KOCH GIULIO",
                 "08/12/2026; 13:00; 2 Inizio  Singolare Maschile Under 14 SPAGNOLO ALESSIO vs DICECCA DAVIDE Inizio  Singolare Maschile Under 18 LORI LEONARDO vs CELANI EDOARDO Inizio  Singolare Maschile Under 18 GRASSO RICCARDO vs SOARE BRIAN NEKTARIE"
+            ]
+        },
+        {
+            "nome": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
+            "data": "09/12/2026",
+            "partite": [
+                "09/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3 Campo 4",
+                "09/12/2026; 15:30; 1 Inizio  Singolare Maschile Under 14 COLARUSSO GIOVANNI vs ZUGARO ANDREA Inizio  Singolare Maschile Under 14 BARABINO DIEGO vs RULLO FEDERICO Inizio  Singolare Maschile Under 14 SCARCIGLIA MATTIA vs DICECCA DAVIDE Inizio  Singolare Maschile Under 18 FARINA MARCO vs LORI LEONARDO",
+                "09/12/2026; 17:30; 2 Inizio  Singolare Maschile Under 18 SOARE BRIAN NEKTARIE vs FERRARI FRANCESCO Inizio  Singolare Maschile Under 12 GANGEMI NICHOLAS vs MARCHETTI MATTEO Inizio  Singolare Maschile Under 12 PRIAMO ALESSANDRO vs KOCH GIULIO"
+            ]
+        },
+        {
+            "nome": "CAMPIONATI ITALIANI UNDER 16 MASCHILI - BY ITALGAS (PRESSO CPO TIRRENIA)",
+            "data": "08/12/2026",
+            "partite": [
+                "08/12/2026; 00:00; No. Campo 1 Campo 2",
+                "08/12/2026; 10:00; 1 Inizio  Singolare Maschile Under 16 LUPO PETER JOSEF vs TRANCIUC MARCO ANTONIO Inizio  Singolare Maschile Under 16 VENTURA QUISPE GIORDANO RAFAEL vs VOLTAREL EDOARDO",
+                "08/12/2026; 00:00; 2 A seguire Singolare Maschile Under 16 HUBER MORETTI EDOARDO vs GALLO FILIPPO A seguire Singolare Maschile Under 16 CRICRÌ ENRICO vs FAZION FILIPPO"
+            ]
+        },
+        {
+            "nome": "CAMPIONATI ITALIANI UNDER 16 FEMMINILI - BY ITALGAS (PRESSO CPO FORMIA)",
+            "data": "08/12/2026",
+            "partite": [
+                "08/12/2026; 00:00; No. Campo 1 (Centrale) Campo 2",
+                "08/12/2026; 09:00; 1 Inizio  Singolare Femminile Under 16 BENTINI ANGIE vs MATRIGIANI ANGELICA Inizio  Singolare Femminile Under 16 ABRIOLA ELISA vs PALMUCCI GIADA",
+                "08/12/2026; 00:00; 2 A seguire Singolare Femminile Under 16 ZOPPAS GIULIA vs ANGELI GIOIA A seguire Singolare Femminile Under 16 SANTI CLARISSA vs SLAV MARTINA",
+                "08/12/2026; 15:00; 3 Non prima delle Singolare Femminile Under 16 MENTO NOEMI SOFIA vs TAMIRSI TEODORA GIULIA Non prima delle Singolare Femminile Under 16 FABBRI CAMILLA vs ZEMA NOELLE",
+                "08/12/2026; 00:00; 4 A seguire Singolare Femminile Under 16 JOHRI ISABELLA vs GURGHEAN REBECCA A seguire Singolare Femminile Under 16 ARADA GAIA vs DEL SAL BIANCA",
+                "08/12/2026; 00:00; 5 A seguire Singolare Femminile Under 16 OVARELLI ARIANNA vs TRANCHERO ELEONORA A seguire Singolare Femminile Under 16 FRANCESCONI BIANCA vs ZEMA VIRGINIA"
             ]
         }
     ]
