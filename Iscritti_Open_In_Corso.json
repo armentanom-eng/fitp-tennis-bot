@@ -1,43 +1,6 @@
 {
     "tornei": [
         {
-            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=89FBD4DD-CD35-4E89-AD5C-23D7E13F9CC8",
-            "categoria": "RODEO DI NATALE",
-            "tabellone": "Singolare Maschile Open",
-            "iscritti": [
-                "MARCO VERONA4.3",
-                "MASSIMILIANO MORRONE4.1",
-                "OSCAR ALVISE CALAO4.NC",
-                "SIMONE GUIDI4.4",
-                "GIORGIO MARCELLI4.NC",
-                "GIUSEPPE FEDERICO PALMIERI4.NC",
-                "VASCO GAUDIO4.3",
-                "DANIELE GIORGI4.4",
-                "UMBERTO BONATO4.NC",
-                "LEONARDO MICHELANGELO MARZI GUIZADO4.2",
-                "MATTEO GUAZZONE4.2",
-                "JACOPO FORTUNATI4.1",
-                "ANDREA CATARINACCI 4.1",
-                "SALVATORE CIRAFICI4.5",
-                "DANILO  BORAGINE 4.4",
-                "SABINO IACOBONE4.1",
-                "GABRIELE TRAVERSA4.3",
-                "DARIO LIGALUPO3.4",
-                "TOMMASO BELLI3.3"
-            ]
-        },
-        {
-            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=89FBD4DD-CD35-4E89-AD5C-23D7E13F9CC8",
-            "categoria": "RODEO DI NATALE",
-            "tabellone": "Singolare Femminile Open",
-            "iscritti": [
-                "ELENA GAUDIO4.3",
-                "MARIJANA DONATI4.3",
-                "CHIARA RUETTA4.3",
-                "MARIANNA GALATRO4.NC"
-            ]
-        },
-        {
             "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=5ADC1B55-A647-4B06-A84A-C7EDDBCC8D3D",
             "categoria": "LIFE CLUB M/F",
             "tabellone": "Singolare Maschile Open LIM. 4.NC - 3.1",
@@ -102,6 +65,27 @@
                 "DAVIDE DEL PRETE4.NC",
                 "ALESSANDRO SALVATORI4.5",
                 "GABRIELE CARDARELLI4.4"
+            ]
+        },
+        {
+            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=5ADC1B55-A647-4B06-A84A-C7EDDBCC8D3D",
+            "categoria": "LIFE CLUB M/F",
+            "tabellone": "Singolare Femminile Open LIM. 4.NC - 3.1",
+            "iscritti": [
+                "BARBARA PIETROPAOLI4.1",
+                "ANGELIKA BEATA TULACZ4.3",
+                "JASMINE BALDACCHINI4.2",
+                "EVA CERASO4.NC",
+                "MARGHERITA CICCOMARTINO4.NC",
+                "MARIA DOMENICONI4.2",
+                "MARIA ANTONIETTA PACIFICI3.5",
+                "GAIA ANTONUCCI4.NC",
+                "GINEVRA IABONI3.4",
+                "BARBARA PALUCCI4.4",
+                "BENEDETTA SATALIA3.5",
+                "FRANCESCA MAFFIA3.5",
+                "CONCETTA CUNDO'4.2",
+                "CAROLA FIORAMONTI4.6"
             ]
         },
         {
