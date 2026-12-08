@@ -1,5 +1,5 @@
 {
-    "report_data": "08/12/2026 15:10",
+    "report_data": "08/12/2026 21:42",
     "tornei": [
         {
             "nome": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
@@ -29,6 +29,17 @@
             ]
         },
         {
+            "nome": "CAMPIONATI ITALIANI UNDER 16 MASCHILI - BY ITALGAS (PRESSO CPO TIRRENIA)",
+            "data": "09/12/2026",
+            "partite": [
+                "09/12/2026; 00:00; No. Campo 1 Campo 2 Campo 6 Campo 7",
+                "09/12/2026; 09:00; 1 Inizio  Singolare Maschile Under 16 PASTRAV RICCARDO BOGDAN vs DE CAMARGO NARDI JOAO PEDRO Inizio  Singolare Maschile Under 16 GALESI GABRIELE vs CICCHINELLI LEONARDO Inizio  Singolare Maschile Under 16 TANZI GIANLUCA vs VISCIONE PAOLO Inizio  Singolare Maschile Under 16 GALLO ALESSANDRO MATTEO vs CORTESI FREDERICK",
+                "09/12/2026; 00:00; 2 A seguire Singolare Maschile Under 16 FUMAGALLI TOMMASO vs MORERA EDOARDO A seguire Singolare Maschile Under 16 BARBERO LEONARDO vs MANTOVANI SEBASTIANO A seguire Singolare Maschile Under 16 MASERA DIEGO vs HUBER MORETTI EDOARDO A seguire Singolare Maschile Under 16 CATTANEO CESARE vs TESTI ELIO",
+                "09/12/2026; 11:00; 3 Non prima delle Singolare Maschile Under 16 RUSCA MATTEO vs LANDI RICCARDO Non prima delle Singolare Maschile Under 16 BAGNUOLI LUCA vs GHIA GIORGIO Non prima delle Singolare Maschile Under 16 CERBO ANDREA vs BERNABO; LEONARDO Non prima delle Singolare Maschile Under 16 VENTURA QUISPE GIORDANO RAFAEL vs RAMPINELLI LORENZO",
+                "09/12/2026; 00:00; 4 A seguire Singolare Maschile Under 16 FRASCONI DANIEL vs PRETOLANI RICCARDO A seguire Singolare Maschile Under 16 ARCANGELI ALESSANDRO vs TRANCIUC MARCO ANTONIO A seguire Singolare Maschile Under 16 BRIGNOLI MARCO vs DI LORENZO NICOLA A seguire Singolare Maschile Under 16 ROVERI ZENO vs FAZION FILIPPO"
+            ]
+        },
+        {
             "nome": "CAMPIONATI ITALIANI UNDER 16 FEMMINILI - BY ITALGAS (PRESSO CPO FORMIA)",
             "data": "08/12/2026",
             "partite": [
@@ -38,6 +49,18 @@
                 "08/12/2026; 15:00; 3 Non prima delle Singolare Femminile Under 16 MENTO NOEMI SOFIA vs TAMIRSI TEODORA GIULIA Non prima delle Singolare Femminile Under 16 FABBRI CAMILLA vs ZEMA NOELLE",
                 "08/12/2026; 00:00; 4 A seguire Singolare Femminile Under 16 JOHRI ISABELLA vs GURGHEAN REBECCA A seguire Singolare Femminile Under 16 ARADA GAIA vs DEL SAL BIANCA",
                 "08/12/2026; 00:00; 5 A seguire Singolare Femminile Under 16 OVARELLI ARIANNA vs TRANCHERO ELEONORA A seguire Singolare Femminile Under 16 FRANCESCONI BIANCA vs ZEMA VIRGINIA"
+            ]
+        },
+        {
+            "nome": "CAMPIONATI ITALIANI UNDER 16 FEMMINILI - BY ITALGAS (PRESSO CPO FORMIA)",
+            "data": "09/12/2026",
+            "partite": [
+                "09/12/2026; 00:00; No. Campo 1 (Centrale) Campo 2",
+                "09/12/2026; 09:00; 1 Inizio  Singolare Femminile Under 16 FIORENZA GIULIA vs BONACCORSO GIULIA MARIA SOFIA Inizio  Singolare Femminile Under 16 MANFRIN ANNA vs ROTTEGLIA OLIVIA",
+                "09/12/2026; 00:00; 2 A seguire Singolare Femminile Under 16 CONCETTI BIANCA MARIA vs CASALINO LUDOVICA A seguire Singolare Femminile Under 16 PALMUCCI GIADA vs DMITRIEV ANASTASIA",
+                "09/12/2026; 00:00; 3 A seguire Singolare Femminile Under 16 MONDIN GAIA vs PUSCEDDU MARTINA A seguire Singolare Femminile Under 16 FUZIO FRANCESCA vs MATRIGIANI ANGELICA",
+                "09/12/2026; 00:00; 4 A seguire Singolare Femminile Under 16 CASTRACANI CAMILLA OLGA vs MONTORSI FRANCESCA A seguire Singolare Femminile Under 16 BOTTOSSO ANNA LOU vs FERRETTI MARGHERITA",
+                "09/12/2026; 00:00; 5 A seguire Singolare Femminile Under 16 MIRABILE ELISA vs ANGELI GIOIA A seguire Singolare Femminile Under 16 SANTI CLARISSA vs GOGLIA ANGELA"
             ]
         }
     ]
