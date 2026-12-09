@@ -454,7 +454,13 @@
                 "RICCARDO BOGDAN PASTRAV2.6",
                 "ELIO TESTI2.6",
                 "RICCARDO LANDI2.6",
-                "PAOLO VISCIONE2.6"
+                "PAOLO VISCIONE2.6",
+                "PIETRO BRAMANTI2.7",
+                "ZENO ROVERI2.4",
+                "LUCA BAGNUOLI2.6",
+                "DIEGO MASERA2.5",
+                "ALESSANDRO ARCANGELI2.6",
+                "DANIEL FRASCONI2.5"
             ]
         },
         {
@@ -512,7 +518,34 @@
             "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=C0EE7B04-C291-4955-B217-F77AE138C592",
             "categoria": "CAMPIONATI ITALIANI UNDER 16 FEMMINILI - by ITALGAS (presso CPO Formia)",
             "tabellone": "Doppio Femminile Under 16",
-            "iscritti": []
+            "iscritti": [
+                "ISABELLA JOHRI2.6",
+                "LUDOVICA CASALINO2.4",
+                "GAIA MONDIN2.5",
+                "OLIVIA ROTTEGLIA2.5",
+                "ANGELICA MATRIGIANI2.6",
+                "GIULIA FIORENZA2.6",
+                "FRANCESCA MONTORSI2.5",
+                "ANNA LOU BOTTOSSO2.6",
+                "MARGHERITA FERRETTI2.5",
+                "BIANCA MARIA CONCETTI2.5",
+                "ANGELA GOGLIA2.5",
+                "GIADA PALMUCCI2.7",
+                "CAMILLA OLGA CASTRACANI2.5",
+                "FRANCESCA FUZIO2.5",
+                "BIANCA FRANCESCONI2.6",
+                "ARIANNA OVARELLI2.4",
+                "ELEONORA TRANCHERO2.5",
+                "GIULIA MARIA SOFIA BONACCORSO2.4",
+                "ANNA MANFRIN2.4",
+                "BIANCA DEL SAL2.6",
+                "NOELLE ZEMA2.5",
+                "ANASTASIA DMITRIEV2.5",
+                "VIRGINIA ZEMA2.5",
+                "CAMILLA FABBRI2.5",
+                "NOEMI SOFIA MENTO2.5",
+                "CLARISSA SANTI2.7"
+            ]
         }
     ]
 }
