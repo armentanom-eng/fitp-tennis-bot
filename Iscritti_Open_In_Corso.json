@@ -229,21 +229,6 @@
         {
             "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=8D09CF2A-73D6-4FFD-8D7C-DE108EE248EC",
             "categoria": "III TAPPA WINTER 34 - EMPIRE ASD - III E IV CAT M e F - Singolari e doppi",
-            "tabellone": "Doppio Maschile Open",
-            "iscritti": [
-                "LORENZO ARMENTO3.2",
-                "LEONARDO GAMBARARA3.3",
-                "GABRIELE DIODATO3.4",
-                "FRANCESCO VURCHIO3.5",
-                "FLAVIO PENNACCHI4.2",
-                "LEONARDO BETTO3.5",
-                "LEONARDO MUSCELLA3.3",
-                "TOMMASO MUSCELLA3.1"
-            ]
-        },
-        {
-            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=8D09CF2A-73D6-4FFD-8D7C-DE108EE248EC",
-            "categoria": "III TAPPA WINTER 34 - EMPIRE ASD - III E IV CAT M e F - Singolari e doppi",
             "tabellone": "Doppio Misto Open",
             "iscritti": [
                 "BIANCA PIRRONE3.3",
