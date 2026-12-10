@@ -1,50 +1,6 @@
 {
     "tornei": [
         {
-            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=052E3238-CF63-47AE-8260-562DAD24A1AA",
-            "categoria": "4° ed. MAGICAR GARAGE OPEN 450 EURO",
-            "tabellone": "Singolare Maschile Open",
-            "iscritti": [
-                "EMANUELE ESPOSITO2.6",
-                "EMANUELE VESPAZIANI4.NC",
-                "FLAVIO CIMINI3.2",
-                "MASSIMILIANO MESSINA4.4",
-                "FLAVIO FRANCO BOCCAFOGLI4.3",
-                "EDOARDO MONTI2.4",
-                "CLAUDIO BASTIANELLI2.7",
-                "JACOPO MARZELLA3.2",
-                "GABRIELE ABBAMONDI2.8",
-                "ANDREA FIANO2.6",
-                "RICCARDO TERZOLI2.4",
-                "FRANCESCO MUSILLI4.1",
-                "FABRIZIO LOI4.1",
-                "FRANCESCO CUPINI4.1",
-                "ALEX ARDUINI2.8",
-                "PAOLO TIRANTI3.5",
-                "ANDREA BOLOGNESI3.1",
-                "ARMANDO IERVOLINO4.1",
-                "DIEGO DELLA MARTA4.1",
-                "VALERIO PIACENTI3.1",
-                "ALESSANDRO CARACCIOLO2.6",
-                "ALEX HADLEY3.3",
-                "FILIPPO LANCIERI2.7",
-                "VALERIO TOCCINI3.2",
-                "ALESSANDRO BARBIERI2.5",
-                "CARLO CIAMPA2.7",
-                "OMAR EL ABASIRY3.5",
-                "GIULIO MARINELLI3.4",
-                "FEDERICO SCIPIONI3.2"
-            ]
-        },
-        {
-            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=052E3238-CF63-47AE-8260-562DAD24A1AA",
-            "categoria": "4° ed. MAGICAR GARAGE OPEN 450 EURO",
-            "tabellone": "Singolare Femminile Open",
-            "iscritti": [
-                "FLAVIA VINCI3.5"
-            ]
-        },
-        {
             "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=12E555B7-01C6-4651-928D-F20394261E3C",
             "categoria": "2° Tappa Circuito invernale CRLazio 4° categoria singole M/F doppio M/F/Misto lim: 4.1",
             "tabellone": "Singolare Maschile Open",
@@ -165,7 +121,9 @@
                 "FILIPPO OLIVIERO4.NC",
                 "LUIGI CIVILOTTI4.5",
                 "MARIO SILVESTRO4.3",
-                "MELCHIORRE GIARRAPUTO4.2"
+                "MELCHIORRE GIARRAPUTO4.2",
+                "ALBERTO CICCIARELLA4.6",
+                "LORENZO  ANTONELLI 4.3"
             ]
         },
         {
