@@ -1,6 +1,19 @@
 {
-    "report_data": "10/12/2026 00:32",
+    "report_data": "10/12/2026 07:50",
     "tornei": [
+        {
+            "nome": "CAMPIONATI ITALIANI UNDER 16 FEMMINILI - BY ITALGAS (PRESSO CPO FORMIA)",
+            "data": "10/12/2026",
+            "partite": [
+                "10/12/2026; 00:00; No. Campo 1 (Centrale) Campo 2",
+                "10/12/2026; 09:00; 1 Inizio  Singolare Femminile Under 16 OVARELLI ARIANNA vs ZEMA VIRGINIA Inizio  Singolare Femminile Under 16 FUZIO FRANCESCA vs PUSCEDDU MARTINA",
+                "10/12/2026; 00:00; 2 A seguire Singolare Femminile Under 16 JOHRI ISABELLA vs DEL SAL BIANCA A seguire Singolare Femminile Under 16 MANFRIN ANNA vs CASALINO LUDOVICA",
+                "10/12/2026; 12:00; 3 Non prima delle Singolare Femminile Under 16 CASTRACANI CAMILLA OLGA vs SANTI CLARISSA Non prima delle Singolare Femminile Under 16 ANGELI GIOIA vs FERRETTI MARGHERITA",
+                "10/12/2026; 00:00; 4 A seguire Singolare Femminile Under 16 DMITRIEV ANASTASIA vs BONACCORSO GIULIA MARIA SOFIA A seguire Singolare Femminile Under 16 MENTO NOEMI SOFIA vs ZEMA NOELLE",
+                "10/12/2026; 16:00; GOGLIA ANGELA vs FRANCESCONI BIANCA; BOTTOSSO ANNA LOU vs ROTTEGLIA OLIVIA",
+                "10/12/2026; 00:00; JOHRI ISABELLA vs ZEMA VIRGINIA; ZEMA NOELLE vs FUZIO FRANCESCA"
+            ]
+        },
         {
             "nome": "CAMPIONATI ITALIANI UNDER 16 MASCHILI - BY ITALGAS (PRESSO CPO TIRRENIA)",
             "data": "10/12/2026",
@@ -10,15 +23,6 @@
                 "10/12/2026; 00:00; 2 A seguire Singolare Maschile Under 16 ROVERI ZENO vs BRIGNOLI MARCO A seguire Singolare Maschile Under 16 HUBER MORETTI EDOARDO vs VISCIONE PAOLO A seguire Singolare Maschile Under 16 ARCANGELI ALESSANDRO vs PRETOLANI RICCARDO A seguire Singolare Maschile Under 16 LANDI RICCARDO vs GHIA GIORGIO",
                 "10/12/2026; 14:00; PASTRAV RICCARDO BOGDAN vs GALLO ALESSANDRO MATTEO; FRASCONI DANIEL vs BARBERO LEONARDO",
                 "10/12/2026; 15:00; GHIA GIORGIO vs LANDI RICCARDO; MANTOVANI SEBASTIANO vs BRAMANTI PIETRO"
-            ]
-        },
-        {
-            "nome": "PRE-CHRISTMAS JUNIOR CUP UNDER 12-14-16/18 M&F",
-            "data": "10/12/2026",
-            "partite": [
-                "10/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3 Campo 4",
-                "10/12/2026; 15:00; 1 Inizio  Singolare Maschile Under 14 BARABINO DIEGO vs COLARUSSO GIOVANNI Inizio  Singolare Maschile Under 14 KOCH GIULIO vs SPADONI EDOARDO MARIA Inizio  Singolare Maschile Under 14 VIVONA MICHELE vs PROTO TOMMASO Inizio  Singolare Maschile Under 14 GUIDA ANDREA vs SCARCIGLIA MATTIA",
-                "10/12/2026; 18:30; 2 Inizio  Singolare Maschile Under 14 BOCCANERA GIORGIO vs INZIRILLO VALERIO"
             ]
         }
     ]
