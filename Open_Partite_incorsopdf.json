@@ -1,18 +1,6 @@
 {
-    "report_data": "10/12/2026 19:11",
+    "report_data": "11/12/2026 03:01",
     "tornei": [
-        {
-            "nome": "LIFE CLUB M/F",
-            "data": "10/12/2026",
-            "partite": [
-                "10/12/2026; 00:00; No. Campo 1 Campo 2",
-                "10/12/2026; 11:00; 1 MIRAZITA ANDREA vs ROSSI EMILIANO",
-                "10/12/2026; 15:00; 1 MALIGHETTI MASSIMO vs DI GIAMBERARDINO SERGIO",
-                "10/12/2026; 16:30; 1 DI FILIPPO MAURO vs ANDREOLI CARLO Inizio  Singolare Maschile Open LIM; 1 MANDALÀ VITTORIO vs GIULIANI MARCO",
-                "10/12/2026; 18:00; 1 PIETROPAOLI BARBARA vs SATALIA BENEDETTA Inizio  Singolare Femminile Open LIM; 1 MAFFIA FRANCESCA vs BALDACCHINI JASMINE",
-                "10/12/2026; 19:30; 1 ALBANESE FEDERICO vs MODICA ALESSANDRO Non prima delle Singolare Maschile Open LIM; 1 GALANTE ALESSANDRO vs PERINI JACOPO"
-            ]
-        },
         {
             "nome": "LIFE CLUB M/F",
             "data": "11/12/2026",
@@ -23,30 +11,6 @@
                 "11/12/2026; 16:30; 1 CIOCIANO LORENZO vs MALIGHETTI MASSIMO o DI GIAMBERARDINO SERGIO Inizio  Singolare Maschile Open LIM; 1 VACCARO MASSIMO vs MANDALÀ VITTORIO o GIULIANI MARCO",
                 "11/12/2026; 18:00; MAZZUCA RAUL vs MALIGHETTI MASSIMO; PILLA LUCA vs COLOMBO RUGGERO",
                 "11/12/2026; 19:30; 1 ROSSI EMILIANO vs GALANTE ALESSANDRO o PERINI JACOPO"
-            ]
-        },
-        {
-            "nome": "III TAPPA WINTER 34 - EMPIRE ASD - III E IV CAT M E F - SINGOLARI E DOPPI",
-            "data": "10/12/2026",
-            "partite": [
-                "10/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3",
-                "10/12/2026; 14:00; 1 Inizio  Singolare Maschile Open DIODATO GABRIELE vs ROSSI EMILIANO Inizio  Singolare Femminile Open DE LILLO MARIA CAROLINA vs PELLEGRINI QUARANTOTTI GINEVRA",
-                "10/12/2026; 15:30; 2 Non prima delle Singolare Femminile Open PIERETTI ALESSANDRA vs PENCO SIMONA Inizio  Singolare Maschile Open MIELE GAETANO ZENO vs TEI JACOPO",
-                "10/12/2026; 17:00; 3 Non prima delle Singolare Femminile Open PEPTANARU RIHANNA vs MAZZA EVA Non prima delle Singolare Femminile Open RICERCATO JULIE vs GIANNINI CECILIA EMMA Inizio  Singolare Femminile Open GIARDINELLI GIOVANNA vs CERRITI GAIA",
-                "10/12/2026; 18:30; 4 Non prima delle Singolare Maschile Open BALISTRIERI ADRIANO vs FORNARI MATTIA Non prima delle Singolare Maschile Open VALANZUOLO EMILIO vs BARONI NICCOLO; Non prima delle Singolare Maschile Open RODIO FABRIZIO vs MUSCELLA LEONARDO",
-                "10/12/2026; 20:00; 5 Non prima delle Singolare Maschile Open BOLLETTA FILIPPO vs SAVOIA LUCA Non prima delle Singolare Femminile Open BLEVE EVA vs ASSISI EMMA Non prima delle Singolare Maschile Open GAMBARARA LEONARDO vs CANNELLA ROBERTO"
-            ]
-        },
-        {
-            "nome": "III TAPPA WINTER 34 - EMPIRE ASD - III E IV CAT M E F - SINGOLARI E DOPPI",
-            "data": "11/12/2026",
-            "partite": [
-                "11/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3",
-                "11/12/2026; 14:00; 1 Inizio  Singolare Maschile Open HENTSCHEL MAXIMILIAN vs FIATA DAVIDE",
-                "11/12/2026; 15:30; 2 Non prima delle Singolare Maschile Open CARINCI DAVIDE vs SARRA LORENZO Inizio  Singolare Maschile Open TEI JACOPO vs GIURANNA MATTEO",
-                "11/12/2026; 17:00; 3 Non prima delle Singolare Maschile Open SANSONE GIOVANNI vs GIACOPELLO LUCA Non prima delle Singolare Maschile Open ANNECCHIARICO CARLO vs GAMBARARA LEONARDO o CANNELLA ROBERTO Inizio  Singolare Maschile Open BETTO LEONARDO vs RODIO FABRIZIO o MUSCELLA LEONARDO",
-                "11/12/2026; 18:30; 4 Non prima delle Singolare Maschile Open CASTALDO ANDREA vs VALANZUOLO EMILIO o BARONI NICCOLO; Non prima delle Singolare Femminile Open CERRITI GAIA vs PIRRONE BIANCA Non prima delle Singolare Maschile Open ESPOSITO TOMMASO vs BALISTRIERI ADRIANO o FORNARI MATTIA",
-                "11/12/2026; 20:00; 5 Non prima delle Singolare Femminile Open TRAYKOVA LYUBA vs SENIA MARIAELENA Non prima delle Singolare Maschile Open GORLA CRISTIAN vs ARMENTO LORENZO"
             ]
         }
     ]
