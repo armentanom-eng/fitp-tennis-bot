@@ -1,4 +1,15 @@
 {
-    "report_data": "17/12/2026 11:10",
-    "tornei": []
+    "report_data": "17/12/2026 19:14",
+    "tornei": [
+        {
+            "nome": "2° RODEO OPEN ANANDA",
+            "data": "18/12/2026",
+            "partite": [
+                "18/12/2026; 00:00; No. Campo 2 Campo 4",
+                "18/12/2026; 14:00; 1 Inizio  Singolare Maschile Open INNOCENTI FRANCO vs RICCARDI DANIELE Inizio  Singolare Maschile Open PAZZAGLIA ANGELO vs COCCIONI FRANCESCO",
+                "18/12/2026; 15:00; 2 Non prima delle Singolare Maschile Open FIORAVANTI LEONARDO vs CECCATO EMANUELE",
+                "18/12/2026; 20:00; ANGELO FRANCESCO vs RUSSOTTI FRANCESCO"
+            ]
+        }
+    ]
 }
