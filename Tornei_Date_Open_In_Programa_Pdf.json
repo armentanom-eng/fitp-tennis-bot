@@ -1,14 +1,20 @@
 {
-    "report_data": "17/12/2026 22:37",
+    "report_data": "18/12/2026 10:43",
     "tornei": [
         {
-            "nome": "2° RODEO OPEN ANANDA",
-            "data": "18/12/2026",
+            "nome": "9° RODEO LIM 3.1",
+            "data": "19/12/2026",
             "partite": [
-                "18/12/2026; 00:00; No. Campo 2 Campo 4",
-                "18/12/2026; 14:00; 1 Inizio  Singolare Maschile Open INNOCENTI FRANCO vs RICCARDI DANIELE Inizio  Singolare Maschile Open PAZZAGLIA ANGELO vs COCCIONI FRANCESCO",
-                "18/12/2026; 15:00; 2 Non prima delle Singolare Maschile Open FIORAVANTI LEONARDO vs CECCATO EMANUELE",
-                "18/12/2026; 20:00; ANGELO FRANCESCO vs RUSSOTTI FRANCESCO"
+                "19/12/2026; 00:00; No. Campo 1 (PRINCIPALE) Campo 2 Campo 3 Campo 4",
+                "19/12/2026; 13:00; 1 Inizio  Singolare Maschile Open PALMIERI GIUSEPPE FEDERICO vs INZIRILLO FABIO Inizio  Singolare Maschile Open BONATO UMBERTO vs WERNER CONRAD RICCARDO",
+                "19/12/2026; 13:30; 2 Dopo debito riposo non prima delle Singolare Maschile Open q vs PAVONCELLO EMANUELE Dopo debito riposo non prima delle Singolare Maschile Open CASTORRINI ROBERTO vs q Inizio  Singolare Femminile Open PANSA VIVIANA vs BLANCO ROBERTA",
+                "19/12/2026; 14:30; 3 Dopo debito riposo non prima delle Singolare Maschile Open q o PAVONCELLO EMANUELE vs IANNOTTI MATTEO Dopo debito riposo non prima delle Singolare Maschile Open PELOSI FABIO vs CASTORRINI ROBERTO o q Inizio  Singolare Femminile Open PIERETTI ALESSANDRA vs VISCO EMANUELA Dopo debito riposo non prima delle Singolare Femminile Open ASHRAFI YASMINE vs PANSA VIVIANA o BLANCO ROBERTA",
+                "19/12/2026; 15:30; 4 Dopo debito riposo non prima delle Singolare Maschile Open q o PAVONCELLO EMANUELE o IANNOTTI MATTEO vs CESARINI MATTIA Dopo debito riposo non prima delle Singolare Femminile Open ASHRAFI YASMINE o PANSA VIVIANA o BLANCO ROBERTA vs PIERETTI ALESSANDRA o VISCO EMANUELA",
+                "19/12/2026; 16:30; 5 Dopo debito riposo non prima delle Singolare Maschile Open GIOMBETTI FABIO vs q Dopo debito riposo non prima delle Singolare Maschile Open q vs VUOTTO GIOVANNI",
+                "19/12/2026; 17:30; 6 Dopo debito riposo non prima delle Singolare Maschile Open ALBA ANDREA vs GIOMBETTI FABIO o q Dopo debito riposo non prima delle Singolare Maschile Open q o VUOTTO GIOVANNI vs MOLINARI LUCA",
+                "19/12/2026; 18:30; 7 Dopo debito riposo non prima delle Singolare Maschile Open MASERA FRANCESCO vs ALBA ANDREA o GIOMBETTI FABIO o q Inizio  Singolare Maschile Open GENTILINI DANIELE vs BISCEGLIE GABRIEL Inizio  Singolare Maschile Open LORATO TOMMASO vs GRASSO RICCARDO Dopo debito riposo non prima delle Singolare Maschile Open q o VUOTTO GIOVANNI o MOLINARI LUCA vs RICCI EMANUELE",
+                "19/12/2026; 19:30; 8 Dopo debito riposo non prima delle Singolare Maschile Open MASERA FRANCESCO o ALBA ANDREA o GIOMBETTI FABIO o q Dopo debito riposo non prima delle Singolare Maschile Open LORATO TOMMASO o GRASSO RICCARDO",
+                "19/12/2026; 00:00; vs GENTILINI DANIELE o BISCEGLIE GABRIEL vs q o VUOTTO GIOVANNI o MOLINARI LUCA o RICCI EMANUELE"
             ]
         }
     ]
