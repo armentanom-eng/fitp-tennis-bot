@@ -1,37 +1,22 @@
 {
-    "report_data": "19/12/2026 09:51",
+    "report_data": "19/12/2026 15:22",
     "tornei": [
         {
-            "nome": "2° RODEO OPEN ANANDA",
+            "nome": "2° TAPPA CIRCUITO INVERNALE CRLAZIO 4° CATEGORIA SINGOLE M/F DOPPIO M/F/MISTO LIM: 4.1",
             "data": "19/12/2026",
             "partite": [
                 "19/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3 Campo 4",
-                "19/12/2026; 09:00; 1 Inizio  Singolare Maschile Open ROMUSSI PIETRO vs q Inizio  Singolare Maschile Open CROCETTI FLAVIO vs GIUSTINI RICCARDO Inizio  Singolare Maschile Open q vs MAURA LUCA",
-                "19/12/2026; 10:00; 2 Non prima delle Singolare Maschile Open PARTENIE GABRIEL vs q A seguire Singolare Femminile Open MASSUCCI BARBARA vs CERASO EVA A seguire Singolare Femminile Open CICCOMARTINO MARGHERITA vs ANTONUCCI GAIA",
-                "19/12/2026; 00:00; 3 A seguire Singolare Maschile Open q o MAURA LUCA vs LA CAITA BRANDO A seguire Singolare Maschile Open q vs PALMIERI RAFFAELE A seguire Singolare Maschile Open ZACCARI FLAVIO vs ROMUSSI PIETRO o q",
-                "19/12/2026; 00:00; 4 A seguire Singolare Femminile Open CICCOMARTINO MARGHERITA o ANTONUCCI GAIA vs CENTANI CAMILLA A seguire Singolare Femminile Open COLA NASTASSIA vs MASSUCCI BARBARA o CERASO EVA A seguire Singolare Maschile Open CROCETTI FLAVIO o GIUSTINI RICCARDO vs PARTENIE GABRIEL o q",
-                "19/12/2026; 00:00; 5 A seguire Singolare Maschile Open q o PALMIERI RAFFAELE vs DANTE VINCENZO A seguire Singolare Maschile Open q o MAURA LUCA o LA CAITA BRANDO vs MARUSIC LOZZI JULIAN A seguire Singolare Maschile Open LIBERTINI EZIO vs ZACCARI FLAVIO o ROMUSSI PIETRO o q",
-                "19/12/2026; 14:00; 6 Non prima delle Singolare Femminile Open TULACZ ANGELIKA BEATA vs COLA NASTASSIA o MASSUCCI BARBARA o CERASO EVA Non prima delle Singolare Femminile Open CICCOMARTINO MARGHERITA o ANTONUCCI GAIA o CENTANI CAMILLA vs MASSA IRIS CARMELA A seguire Singolare Maschile Open TAFFURI ANTONIO vs CROCETTI FLAVIO o GIUSTINI RICCARDO o PARTENIE GABRIEL o q",
-                "19/12/2026; 00:00; 7 A seguire Singolare Maschile Open q o PALMIERI RAFFAELE o DANTE VINCENZO vs COLARUSSO GIOVANNI A seguire Singolare Maschile Open LIBERTINI EZIO o ZACCARI FLAVIO o ROMUSSI PIETRO o q vs TAFFURI ANTONIO o CROCETTI FLAVIO o GIUSTINI RICCARDO o PARTENIE GABRIEL o q",
-                "19/12/2026; 16:30; 8 Dopo debito riposo non prima delle Singolare Maschile Open q o PALMIERI RAFFAELE o DANTE VINCENZO o COLARUSSO GIOVANNI vs",
-                "19/12/2026; 00:00; q o MAURA LUCA o LA CAITA BRANDO o MARUSIC LOZZI JULIAN",
-                "19/12/2026; 00:00; q o MAURA LUCA o LA CAITA BRANDO o MARUSIC LOZZI JULIAN"
+                "19/12/2026; 12:30; 1 Inizio  Singolare Maschile Open DE PAOLIS DAVID vs AMATO ALESSANDRO Inizio  Singolare Maschile Open DEL CASTELLO ADRIANO vs MASSA STEFANO Inizio  Singolare Femminile Open NAZZINI LUISA vs RAPINESI EMMA Inizio  Singolare Femminile Open ALBANESE MARTINA vs FAZI PIA",
+                "19/12/2026; 14:00; 2 Non prima delle Singolare Maschile Open NERVI ANDREA vs NAPPA MAURIZIO Non prima delle Singolare Maschile Open GENOVESE ANTONIO vs CORBUCCI CLAUDIO Non prima delle Doppio Maschile Open SILVESTRO MARIO; GIARRAPUTO MELCHIORRE vs CIVILOTTI LUIGI; CICCIARELLA ALBERTO vs LILLO MASSIMILIANO"
             ]
         },
         {
-            "nome": "9° RODEO LIM 3.1",
+            "nome": "4° ED. MAGICAR GARAGE OPEN 450 EURO",
             "data": "19/12/2026",
             "partite": [
-                "19/12/2026; 00:00; No. Campo 1 (PRINCIPALE) Campo 2 Campo 3 Campo 4",
-                "19/12/2026; 13:00; 1 Inizio  Singolare Maschile Open PALMIERI GIUSEPPE FEDERICO vs INZIRILLO FABIO Inizio  Singolare Maschile Open BONATO UMBERTO vs WERNER CONRAD RICCARDO",
-                "19/12/2026; 13:30; 2 Dopo debito riposo non prima delle Singolare Maschile Open q vs PAVONCELLO EMANUELE Dopo debito riposo non prima delle Singolare Maschile Open CASTORRINI ROBERTO vs q Inizio  Singolare Femminile Open PANSA VIVIANA vs BLANCO ROBERTA",
-                "19/12/2026; 14:30; 3 Dopo debito riposo non prima delle Singolare Maschile Open q o PAVONCELLO EMANUELE vs IANNOTTI MATTEO Dopo debito riposo non prima delle Singolare Maschile Open PELOSI FABIO vs CASTORRINI ROBERTO o q Inizio  Singolare Femminile Open PIERETTI ALESSANDRA vs VISCO EMANUELA Dopo debito riposo non prima delle Singolare Femminile Open ASHRAFI YASMINE vs PANSA VIVIANA o BLANCO ROBERTA",
-                "19/12/2026; 15:30; 4 Dopo debito riposo non prima delle Singolare Maschile Open q o PAVONCELLO EMANUELE o IANNOTTI MATTEO vs CESARINI MATTIA Dopo debito riposo non prima delle Singolare Femminile Open ASHRAFI YASMINE o PANSA VIVIANA o BLANCO ROBERTA vs PIERETTI ALESSANDRA o VISCO EMANUELA",
-                "19/12/2026; 16:30; 5 Dopo debito riposo non prima delle Singolare Maschile Open GIOMBETTI FABIO vs q Dopo debito riposo non prima delle Singolare Maschile Open q vs VUOTTO GIOVANNI",
-                "19/12/2026; 17:30; 6 Dopo debito riposo non prima delle Singolare Maschile Open ALBA ANDREA vs GIOMBETTI FABIO o q Dopo debito riposo non prima delle Singolare Maschile Open q o VUOTTO GIOVANNI vs MOLINARI LUCA",
-                "19/12/2026; 18:30; 7 Dopo debito riposo non prima delle Singolare Maschile Open MASERA FRANCESCO vs ALBA ANDREA o GIOMBETTI FABIO o q Inizio  Singolare Maschile Open GENTILINI DANIELE vs BISCEGLIE GABRIEL Inizio  Singolare Maschile Open LORATO TOMMASO vs GRASSO RICCARDO Dopo debito riposo non prima delle Singolare Maschile Open q o VUOTTO GIOVANNI o MOLINARI LUCA vs RICCI EMANUELE",
-                "19/12/2026; 19:30; 8 Dopo debito riposo non prima delle Singolare Maschile Open MASERA FRANCESCO o ALBA ANDREA o GIOMBETTI FABIO o q Dopo debito riposo non prima delle Singolare Maschile Open LORATO TOMMASO o GRASSO RICCARDO",
-                "19/12/2026; 00:00; vs GENTILINI DANIELE o BISCEGLIE GABRIEL vs q o VUOTTO GIOVANNI o MOLINARI LUCA o RICCI EMANUELE"
+                "19/12/2026; 00:00; No. Campo 1 Campo 2",
+                "19/12/2026; 15:00; 1 Inizio  Singolare Maschile Open FIANO ANDREA vs CIAMPA CARLO Inizio  Singolare Maschile Open ABBAMONDI GABRIELE vs ESPOSITO EMANUELE",
+                "19/12/2026; 16:30; 2 Inizio  Singolare Maschile Open PIACENTI VALERIO vs SCIPIONI FEDERICO"
             ]
         }
     ]
