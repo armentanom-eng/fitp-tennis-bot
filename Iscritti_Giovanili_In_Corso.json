@@ -303,7 +303,8 @@
                 ". Q3.4",
                 ". Q3.4",
                 ". Q3.4",
-                ". Q3.4"
+                ". Q3.4",
+                "THOMAS GIOVANNINI3.4"
             ]
         },
         {
@@ -334,7 +335,15 @@
                 "VISNJA KOBILJSKI4.1",
                 "LAURA PUTZER4.1",
                 "LAURA ADAMOVIC4.1",
-                "DANICA ADAMOVIC4.1"
+                "DANICA ADAMOVIC4.1",
+                "GIADA BERLUTI4.2",
+                "PENELOPE PACCHIOLI4.2",
+                "GEMMA  BETORI 4.1",
+                "AMELIA VALENTINI4.1",
+                "GRETA FAEDDA4.1",
+                "GINEVRA CANOVAI4.1",
+                "MARTINA QUARTI4.2",
+                "ELISA RUFFINI4.2"
             ]
         },
         {
@@ -655,7 +664,7 @@
         {
             "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=0CD78AE9-8582-4867-9C67-9472ED999CC5",
             "categoria": "LEMON BOWL 2027 - 43° EDIZIONE - Under10 M/F (Giocatori nati negli anni 2016-2017-2018)",
-            "tabellone": "Singolare Femminile Under 8 (nate nel 2018)",
+            "tabellone": "Tabellone Finale Singolare Femminile Under 8 (nate nel 2018)",
             "iscritti": [
                 "MATILDE LODI4.NC",
                 "SOFIA BONANNI4.NC",
@@ -668,7 +677,11 @@
                 "LAVINIA SERRA4.NC",
                 "LIVIA  ROVELLI 4.NC",
                 "CAMILLA CASIMIRO4.NC",
-                "RACHELE SORBARA4.NC"
+                "RACHELE SORBARA4.NC",
+                "NOVA DE LANGE4.NC",
+                "JOUDE BENMANSOUR4.NC",
+                "MOANA TOLA4.NC",
+                "RITA IBN BRAHIM4.NC"
             ]
         },
         {
@@ -789,7 +802,15 @@
                 "CLARA FARCAS4.NC",
                 "MAYA GROSSI4.NC",
                 "NICOLE GUALCO4.NC",
-                "KENZA IBN BRAHIM4.NC"
+                "KENZA IBN BRAHIM4.NC",
+                "SVEVA SPAGGIARI4.NC",
+                "VIOLA BIAGINI4.NC",
+                "OLIMPIA MARIA  ROSCO 4.NC",
+                "ELEONORA  PORTA4.NC",
+                "NATALIA LIUZZI4.NC",
+                "BIANCA SOFIA ROTELLINI4.NC",
+                "GINEVRA PIPITONE4.NC",
+                "ISABEL ALFANO4.NC"
             ]
         },
         {
@@ -820,7 +841,15 @@
                 "LEO PERKS4.NC",
                 "FREDDIE PALUZZI4.NC",
                 "ADAM BUKHARI4.NC",
-                "LUKA SPASOJEVIC4.NC"
+                "LUKA SPASOJEVIC4.NC",
+                "TOMMASO COLARULLO4.NC",
+                "ALESSANDRO MASCHERA4.NC",
+                "GIOVANNI PIREDDA4.NC",
+                "MASSIMO LEO GRECO4.NC",
+                "MASSIMILIANO RUSSO4.NC",
+                "PAOLO GIRALDI4.NC",
+                "MASSIMO ANTONIO DE BONIS4.NC",
+                "ALESSANDRO  MARSOCCI4.NC"
             ]
         },
         {
@@ -854,19 +883,18 @@
                 "HUSSIEN ABDELSALAM MALAK AHMED4.NC",
                 "YAKOUT MIDDAL4.NC",
                 "HERA MIRO OSMANI4.NC",
-                "ASIJA BAIAGILOVIC4.NC"
+                "ASIJA BAIAGILOVIC4.NC",
+                "COSTANZA PROIETTI BERNINI4.NC",
+                "CHIARA ANTINORI4.NC",
+                "LUDOVICA BOCCHINO4.NC",
+                "SOPHIA DOBSHITS4.NC",
+                "FLAVIA PUDDU4.NC"
             ]
         },
         {
             "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=0CD78AE9-8582-4867-9C67-9472ED999CC5",
             "categoria": "LEMON BOWL 2027 - 43° EDIZIONE - Under10 M/F (Giocatori nati negli anni 2016-2017-2018)",
-            "tabellone": "Tabellone Finale Singolare Maschile Under 08",
-            "iscritti": []
-        },
-        {
-            "torneo": "/Tornei/Dettaglio-Competizione.html?competitionId=0CD78AE9-8582-4867-9C67-9472ED999CC5",
-            "categoria": "LEMON BOWL 2027 - 43° EDIZIONE - Under10 M/F (Giocatori nati negli anni 2016-2017-2018)",
-            "tabellone": "Singolare Maschile Under 10",
+            "tabellone": "Tabellone Finale Singolare Maschile Under 8",
             "iscritti": [
                 "TANCREDI AZZARITA4.NC",
                 "LUIGI BELLOMO4.NC",
@@ -888,7 +916,18 @@
                 "FRANCESCO FALASCO4.NC",
                 "FEDERICO  FONTANA 4.NC",
                 "GIULIO GAGGIOTTI4.NC",
-                "ALBERTO GIOIA4.NC"
+                "ALBERTO GIOIA4.NC",
+                "NEO LANGE4.NC",
+                "DANIAL ANSARI GILANI4.NC",
+                "NICOLO' COLOMBO4.NC",
+                "MARCO CASSESE4.NC",
+                "FILIPPO BUCCHERI4.NC",
+                "LORENZO DI NOCERA CONTIERI4.NC",
+                "MARCOS ENRIQUE HERNANDEZ FALCONE4.NC",
+                "TOMMASO ONORINI4.NC",
+                "GABRIELE ERCOLI4.NC",
+                "BRANDO MAGNIFICO4.NC",
+                "DAVID GRIGA4.NC"
             ]
         }
     ]
