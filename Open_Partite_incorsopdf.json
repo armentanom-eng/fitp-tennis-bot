@@ -1,4 +1,28 @@
 {
-    "report_data": "30/12/2026 11:31",
-    "tornei": []
+    "report_data": "30/12/2026 17:28",
+    "tornei": [
+        {
+            "nome": "5° EDIZIONE \"CHRISTMAS EDITION 2025 M/F SINGOLARI DOPPI LIM. 3° E 4° CAT. DAL 22/12/26 AL 07/01/2027 VILLAYORK GIANICOLO/MONTEVERDE",
+            "data": "30/12/2026",
+            "partite": [
+                "30/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3 Campo 4 Campo 5",
+                "30/12/2026; 11:00; 1 Inizio  Singolare Maschile Open LUCI ALESSANDRO vs RICCI EMANUELE Inizio  Singolare Maschile Open MAZZENGA MARCO vs ORSO EDOARDO Inizio  Singolare Maschile Open LIGUORI RAFFAELE vs LORATO LEONARDO Inizio  Singolare Maschile Open MAZZA VITTORIO vs ZAPPALA",
+                "30/12/2026; 12:30; 2 Non prima delle Singolare Maschile Open MUSCELLA MAURO vs MONTIRONI GABRIELE Non prima delle Singolare Maschile Open CREPACCIOLI LUCA vs MOSCHELLA MARCO Non prima delle Singolare Femminile Open MOSELLA BENEDETTA vs SCALI VERONICA Non prima delle Singolare Femminile Open MORELLI VALENTINA vs BIAGGI MORGANA Inizio  Singolare Femminile Open MELFA FEDERICA vs FERRATO FRANCESCA ROMANA o CUNDO",
+                "30/12/2026; 14:00; 3 Non prima delle Singolare Maschile Open CHERUBINI ANTONIO vs CARRANI FLAVIO Non prima delle Singolare Maschile Open COLELLA ALESSANDRO vs IERVOLINO ARMANDO Non prima delle Singolare Maschile Open DE JULIIS TOMMASO vs CERVELLI FABIO ALBERTO Non prima delle Singolare Maschile Open BENEDETTI LUDOVICO vs MANFREDI GIUSEPPE Non prima delle Singolare Maschile Open ZAPPALA; PAOLO vs TORRESI GIAN CLAUDIO",
+                "30/12/2026; 15:30; 4 Non prima delle Singolare Femminile Open BELLACCI GIULIA vs SABATO GIORGIA Non prima delle Singolare Femminile Open CORICELLI FRANCESCA vs MONDELLO FLAVIA Non prima delle Singolare Maschile Open SACCHI ALESSANDRO vs CHIODI GIANLUCA Non prima delle Singolare Maschile Open GALLI DANIELE vs THOUVERAI MATTEO Non prima delle Singolare Maschile Open BASSANELLI FILIPPO vs BETTO LEONARDO",
+                "30/12/2026; 17:00; 5 Non prima delle Singolare Maschile Open BOZZO ADRIANO vs CARBONETTI RICCARDO Non prima delle Singolare Maschile Open SEGRETO FEDERICO vs TODISCO PAOLO Non prima delle Singolare Maschile Open QUINZI CRISTIANO vs D; ANDREA SERGIO Non prima delle Singolare Maschile Open ROSSI JACOPO vs PICCIONE DANIELE"
+            ]
+        },
+        {
+            "nome": "5° EDIZIONE \"CHRISTMAS EDITION 2025 M/F SINGOLARI DOPPI LIM. 3° E 4° CAT. DAL 22/12/26 AL 07/01/2027 VILLAYORK GIANICOLO/MONTEVERDE",
+            "data": "31/12/2026",
+            "partite": [
+                "31/12/2026; 00:00; No. Campo 1 Campo 2 Campo 3 Campo 4 Campo 5",
+                "31/12/2026; 09:00; 1 Inizio  Singolare Maschile Open TORTORELLA MASSIMILIANO vs MAZZENGA MARCO Inizio  Singolare Maschile Open TORRESI GIAN CLAUDIO vs PACIUCCI ANDREA Non prima delle Singolare Femminile Open VINCI FLAVIA vs SCALI VERONICA Inizio  Singolare Maschile Open LORATO LEONARDO vs BELLI EDOARDO",
+                "31/12/2026; 10:30; 2 Non prima delle Singolare Maschile Open MARROCCHI ANDREA vs SEGRETO FEDERICO o TODISCO PAOLO Non prima delle Singolare Maschile Open FIATA DAVIDE vs QUINZI CRISTIANO o D; ANDREA SERGIO Non prima delle Singolare Femminile Open MORELLI VALENTINA vs DEL PIANO FRANCESCA Non prima delle Singolare Femminile Open CERROCCHI SOFIA vs ASHRAFI YASMINE",
+                "31/12/2026; 12:00; 3 Non prima delle Singolare Maschile Open SACCHI ALESSANDRO vs TEI JACOPO Non prima delle Singolare Maschile Open GALLI DANIELE o THOUVERAI MATTEO vs SCARPETTA AKIRA Non prima delle Singolare Femminile Open CORICELLI FRANCESCA vs FARAONE IOLANDA Non prima delle Singolare Femminile Open MELFA FEDERICA vs PIERETTI ALESSANDRA Non prima delle Singolare Maschile Open MUSCELLA MAURO vs LUCI ALESSANDRO",
+                "31/12/2026; 13:30; 4 Non prima delle Singolare Maschile Open MANCUSO ALESSIO vs ROSSI JACOPO Non prima delle Singolare Maschile Open PASQUINI GABRIELE vs COLELLA ALESSANDRO Non prima delle Singolare Maschile Open MAZZA VITTORIO vs FRANGI PATRIZIO Non prima delle Singolare Femminile Open GERSAK SAVINA vs MARINELLI SIBILLA Non prima delle Singolare Femminile Open MAFFIA FRANCESCA vs SABATO GIORGIA"
+            ]
+        }
+    ]
 }
